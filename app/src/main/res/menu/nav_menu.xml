@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+    <item
+        android:id="@+id/music"
+        android:icon="@drawable/music"
+        android:title="music" />
+    <item
+        android:id="@+id/fav"
+        android:icon="@drawable/vector__7_"
+        android:title="Favourite" />
+    <item
+        android:id="@+id/news"
+        android:icon="@drawable/news"
+        android:title="News" />
+    <item
+        android:id="@+id/menu_profile"
+        android:icon="@drawable/person"
+        android:title="profile" />
+</menu>
